@@ -1,0 +1,65 @@
+repeat task.wait() until game:IsLoaded() and game.Players.LocalPlayer:FindFirstChild("DataLoaded")
+repeat task.wait(1) 
+until game.Players.LocalPlayer.Team ~= nil and game.Players.LocalPlayer.Character and game.Players.LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
+
+local UniverseID = game.GameId
+
+local function SafeLoad(url)
+    pcall(function()
+        loadstring(game:HttpGet(url))()
+    end)
+end
+
+task.spawn(function() SafeLoad("https://raw.githubusercontent.com/vinh129150/hack/refs/heads/main/Notify.lua") end)
+task.spawn(function() SafeLoad("https://raw.githubusercontent.com/WhiteX1208/Scripts/refs/heads/main/CauTrom.luau") end)
+task.spawn(function() SafeLoad("https://raw.githubusercontent.com/noguchihyuga/idk/refs/heads/main/abcyxz.lua") end)
+task.spawn(function() SafeLoad("https://github.com/TlDinhKhoi/Util/raw/refs/heads/main/NotifyBloxKid.luau") end)
+task.spawn(function() SafeLoad("https://luacrack.site/index.php/concacmaydaitoinach/raw/Notify") end)
+
+task.wait(1)
+
+task.spawn(function()
+    local PlaceId = game.PlaceId
+    
+    if getgenv().betabss then
+        SafeLoad("https://raw.githubusercontent.com/hlamx/huhu/master/bssrewrite-obfuscated.lua")
+    elseif PlaceId == 10260193230 then 
+        SafeLoad("https://raw.githubusercontent.com/obiiyeuem/vthangsitink/main/Seahuhu-BananaCat.lua")
+    elseif PlaceId == 7449423635 or PlaceId == 2753915549 or PlaceId == 4442272183 or PlaceId == 122478697296975 or UniverseID == 994732206 then
+        SafeLoad("https://raw.githubusercontent.com/obiiyeuem/vthangsitink/main/BF-BananaCat.lua")
+    elseif PlaceId == 4520749081 or PlaceId == 6381829480 or PlaceId == 15759515082 or PlaceId == 5931540094 then 
+        repeat task.wait() until game.Players.LocalPlayer:FindFirstChild("DataLoaded") and game.Players.LocalPlayer.DataLoaded.Value == true
+        SafeLoad("https://raw.githubusercontent.com/obiiyeuem/vthangsitink/main/KL-BananaCat.lua")
+    elseif PlaceId == 18901165922 or PlaceId == 19006211286 then 
+        SafeLoad("https://raw.githubusercontent.com/obiiyeuem/vthangsitink/refs/heads/main/PetsGo.lua")
+    elseif PlaceId == 16732694052 then 
+        SafeLoad("https://raw.githubusercontent.com/AhmadV99/Banana-Cat-Hub/main/Fisch.lua")
+    elseif UniverseID == 5844593548 then 
+        SafeLoad("https://raw.githubusercontent.com/obiiyeuem/vthangsitink/main/AnimeReborn.lua")
+    elseif UniverseID == 6325068386 then
+        SafeLoad("https://raw.githubusercontent.com/obiiyeuem/vthangsitink/refs/heads/main/Bluelock.lua")
+    elseif UniverseID == 7074860883 then 
+        SafeLoad("https://raw.githubusercontent.com/obiiyeuem/vthangsitink/main/Arise.lua")
+    elseif UniverseID == 7018190066 then 
+        SafeLoad("https://raw.githubusercontent.com/obiiyeuem/vthangsitink/refs/heads/main/Bananacat-Deadrails.lua")
+    elseif UniverseID == 7436755782 then 
+        SafeLoad("https://raw.githubusercontent.com/obiiyeuem/vthangsitink/refs/heads/main/GrowAGraden.lua")
+    elseif UniverseID == 7709344486 then 
+        SafeLoad("https://raw.githubusercontent.com/obiiyeuem/vthangsitink/refs/heads/main/BananaCat-Brainrot.lua")
+    elseif UniverseID == 7671049560 then
+        SafeLoad("https://raw.githubusercontent.com/obiiyeuem/vthangsitink/refs/heads/main/theforge.lua")
+    else
+        if PlaceId == 1537690962 then -- Bee Swarm ID
+            SafeLoad("https://raw.githubusercontent.com/obiiyeuem/vthangsitink/main/BSS-BananaCat.lua")
+        else
+            SafeLoad("https://raw.githubusercontent.com/obiiyeuem/vthangsitink/main/AV-BananaCat.lua")
+        end
+    end
+end)
+
+-- Notification 
+game.StarterGui:SetCore("SendNotification", {
+    Title = "lieubabbsb",
+    Text = "Banana Cat Hub Loading...",
+    Duration = 5
+})
